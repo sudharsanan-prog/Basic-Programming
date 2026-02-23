@@ -1,10 +1,10 @@
 //Types of Functions in TypeScript
 
 //Function Declaration  - Named Function
-function add(a: number, b: number): number {
+function addition(a: number, b: number): number {
   return a + b;
 }
-console.log("Function Declaration - Add:", add(5, 10));
+console.log("Function Declaration - Add:", addition(5, 10));
 
 //Function Expression - Anonymous Function assigned to a variable
 const subtract = function (a: number, b: number): number {
@@ -79,7 +79,7 @@ setTimeout(function () {
 //String Operators
 let str1: string = "Hello, ";
 let str2: string = "World!";
-let greeting: string = str1 + str2; //concatenation
+//let greeting: string = str1 + str2; //concatenation
 
 console.log("String Operators - Greeting:", greeting); //Output: Hello, World!
 
@@ -153,29 +153,32 @@ console.log("Generator Function - Third yield:", generator.next().value);
 async function asyncFunction(): Promise<string> {
   return "Async Function - Data fetched asynchronously.";
 }
-//Using Optional Chaining Operator
-let person: Person = { name: "John" };
-console.log(
-  "Person's age using Optional Chaining:",
-  person.age ?? "Age not provided"
-);
-console.log(
-  "Person's street using Optional Chaining:",
-  person.address?.street ?? "Street not provided"
-);
+// //Using Optional Chaining Operator
+// let person: Person = { name: "John" };
+// console.log(
+//   "Person's age using Optional Chaining:",
+//   person.age ?? "Age not provided"
+// );
+// console.log(
+//   "Person's street using Optional Chaining:",
+//   person.address?.street ?? "Street not provided"
+// );
 
-// Using the async function
-asyncFunction().then((message) => console.log(message));
-person.age ?? "Age not provided";
+// // Using the async function
+// asyncFunction().then((message) => console.log(message));
+// person.age ?? "Age not provided";
 
-console.log(
-  "Person's street using Optional Chaining:",
-  person.address?.street ?? "Street not provided"
-);
+// console.log(
+//   "Person's street using Optional Chaining:",
+//   person.address?.street ?? "Street not provided"
+// );
 
-//Adding address to person
-person.address = { street: "123 Main St", city: "New York" };
-console.log(
-  "Person's street after adding address:",
-  person.address?.street ?? "Street not provided"
-);
+// //Adding address to person
+// person.address = { street: "123 Main St", city: "New York" };
+// console.log(
+//   "Person's street after adding address:",
+//   person.address?.street ?? "Street not provided"
+// );
+
+
+
