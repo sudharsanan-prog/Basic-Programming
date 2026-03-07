@@ -26,7 +26,7 @@ function greet(name: string, greeting?: string): string {
 console.log("Optional Parameters - Greet:", greet("Alice"));
 console.log(
   "Optional Parameters - Greet with custom greeting:",
-  greet("Bob", "Hi")
+  greet("Bob", "Hi"),
 );
 
 //Default Parameters - Parameters with default values
@@ -56,7 +56,7 @@ function combine(a: string | number, b: string | number): string | number {
 }
 console.log(
   "Function Overloading - Combine strings:",
-  combine("Hello, ", "World!")
+  combine("Hello, ", "World!"),
 );
 console.log("Function Overloading - Combine numbers:", combine(5, 10));
 // console.log(
@@ -72,14 +72,14 @@ console.log("Function Overloading - Combine numbers:", combine(5, 10));
 //Anonymous Function - Function without a name
 setTimeout(function () {
   console.log(
-    "Anonymous Function - This message is from an anonymous function after 1 second."
+    "Anonymous Function - This message is from an anonymous function after 1 second.",
   );
 }, 1000);
 
 //String Operators
 let str1: string = "Hello, ";
 let str2: string = "World!";
-//let greeting: string = str1 + str2; //concatenation
+let greeting: string = str1 + str2; //concatenation
 
 console.log("String Operators - Greeting:", greeting); //Output: Hello, World!
 
@@ -101,7 +101,7 @@ function operateOnNumbers(a: number, b: number): number {
 }
 console.log(
   "Higher-Order Function - Operate on numbers:",
-  operateOnNumbers(5, 10)
+  operateOnNumbers(5, 10),
 );
 
 //Recursive Function - Function that calls itself
@@ -131,7 +131,7 @@ function outerFunction(outerVariable: string) {
       "Closure - Outer Variable:",
       outerVariable,
       "Inner Variable:",
-      innerVariable
+      innerVariable,
     );
   };
 }
@@ -179,6 +179,3 @@ async function asyncFunction(): Promise<string> {
 //   "Person's street after adding address:",
 //   person.address?.street ?? "Street not provided"
 // );
-
-
-
